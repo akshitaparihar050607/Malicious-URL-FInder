@@ -3,7 +3,7 @@
 ### Cyber Threat Intelligence and Malicious URL Detection Platform
 
 
-\<p align="center">   \<img src="docs/images/landing-page.png" alt="Malicious URL Finder landing page" width="100%"> \</p>
+![Malicious URL Finder Landing Page](docs/images/landing-page.png)
 
 ## Overview
 
