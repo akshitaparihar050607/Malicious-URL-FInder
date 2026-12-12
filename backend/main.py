@@ -50,6 +50,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+	"https://malicious-url-finder-frontend-lkaqo61yq-akshitaparihar050607.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
