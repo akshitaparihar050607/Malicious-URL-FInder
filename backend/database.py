@@ -42,11 +42,11 @@ def get_db_credentials(read_only: bool = False) -> dict:
         raise RuntimeError("Database credentials are not configured in backend/.env")
 
     return {
-        "host": host,
+        "host": host.strip(),
         "port": port,
-        "user": user,
+        "user": user.strip(),
         "password": password,
-        "database": database,
+        "database": database.strip(),
     }
 
 
