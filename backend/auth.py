@@ -11,8 +11,8 @@ from fastapi import Depends, HTTPException, Request, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.orm import Session
 
-from backend.database import get_db_session
-from backend.models import AuditLog, User
+from database import get_db_session
+from models import AuditLog, User
 
 # Ensure backend/.env is loaded
 load_dotenv(Path(__file__).resolve().parent / ".env")

@@ -25,15 +25,15 @@ from sqlalchemy import (
 from sqlalchemy.orm import Session
 import pymysql
 
-from backend.auth import (
+from auth import (
     create_access_token,
     get_current_user,
     record_audit_log,
     require_roles,
     verify_password,
 )
-from backend.database import check_database_health, get_db, get_db_session, get_rw_db
-from backend.models import (
+from database import check_database_health, get_db, get_db_session, get_rw_db
+from models import (
     AuditLog,
     Campaign,
     CrimeCategory,
@@ -45,7 +45,7 @@ from backend.models import (
     ThreatSource,
     User,
 )
-from backend.schemas import (
+from schemas import (
     CategoryStat,
     IncidentCreate,
     IncidentListResponse,
@@ -61,7 +61,7 @@ from backend.schemas import (
     UrlCheckRequest,
     UrlReportRequest,
 )
-from backend.url_check import (
+from url_check import (
     InvalidUrl,
     SlidingWindowLimiter,
     build_candidates,
