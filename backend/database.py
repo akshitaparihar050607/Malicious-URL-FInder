@@ -1,3 +1,4 @@
+import ssl
 import os
 import urllib.parse
 from contextlib import contextmanager
@@ -64,10 +65,11 @@ def get_sqlalchemy_url(read_only: bool = False) -> str:
 # Application engine (Least-privilege read/write account: cyber_app)
 app_engine = create_engine(
     get_sqlalchemy_url(read_only=False),
-    pool_size=10,
-    max_overflow=20,
+    pool_size=3,
+    max_overflow=2,
     pool_pre_ping=True,
     pool_recycle=3600,
+    connect_args={"ssl": ssl.create_default_context()},
 )
 
 SessionLocal = sessionmaker(
@@ -106,6 +108,7 @@ def get_db_config(read_only: bool = True) -> dict:
         "autocommit": True,
         "connect_timeout": 5,
         "read_timeout": 10,
+	"ssl":ssl.create_default_context()
     }
 
 

@@ -2,6 +2,7 @@
  * Defang a URL so it cannot be clicked or opened by accident.
  * http -> hxxp, https -> hxxps, dots in host replaced by [.]
  */
+const API_BASE_URL = import.meta.env.VITE_API_URL || '';
 export function defangUrl(rawUrl) {
   if (!rawUrl) return '';
   const match = rawUrl.match(/^(https?):\/\/([^/?#]*)(.*)$/i);
@@ -39,8 +40,7 @@ export async function apiRequest(path, options = {}) {
     ...(options.headers || {}),
   };
 
-  const response = await fetch(path, {
-    ...options,
+const response = await fetch(`${API_BASE_URL}${path}`, {    ...options,
     headers,
   });
 
