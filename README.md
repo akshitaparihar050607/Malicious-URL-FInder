@@ -2,43 +2,53 @@
 
 ### Cyber Threat Intelligence and Malicious URL Detection Platform
 
+\<p align="center">   \<a href="[https://maliciousurlfinder.vercel.app/](https://maliciousurlfinder.vercel.app/)">     \<strong>🌐 View Live Website\</strong>   \</a> \</p>
 
-![Malicious URL Finder Landing Page](docs/images/landing-page.png)
+
 
 ## Overview
 
 Malicious URL Finder is a cybersecurity platform designed to identify malicious URLs, analyse threat intelligence data, and visualise the geographical distribution of malicious URL activity across the world.
 
-The platform combines threat intelligence datasets, data processing pipelines, URL analysis, and interactive visualisations to make cybersecurity insights more accessible.
+The platform integrates external threat intelligence feeds, data processing pipelines, a structured database, and interactive visualisations to make cybersecurity insights more accessible.
 
 ## Key Features
 
-- **Malicious URL Detection:** Identify potentially malicious URLs using threat intelligence data.
-- **Global Threat Visualisation:** Explore the geographical distribution of malicious URL activity through an interactive world map.
+- **Malicious URL Detection:** Identify potentially malicious URLs using threat intelligence records.
+- **Global Threat Map:** Explore the geographical distribution of malicious URL activity through an interactive world map.
 - **Country-wise Analytics:** Visualise malicious URL counts across different countries.
-- **Threat Intelligence Integration:** Process data from external threat intelligence sources.
-- **Interactive Dashboard:** Explore cybersecurity insights through a centralised interface.
+- **Threat Intelligence Integration:** Process data from multiple external threat intelligence sources.
+- **Interactive Dashboard:** Explore threat statistics and cybersecurity insights through a centralised interface.
+- **Data Management:** Store and manage structured threat intelligence records.
 
 ## Tech Stack
 
-| Category        | Technologies                 |
-| --------------- | ---------------------------- |
-| Frontend        | React, HTML, CSS, JavaScript |
-| Backend         | Python, FastAPI              |
-| Database        | MySQL                        |
-| Data Processing | Python, ETL                  |
-| Data Sources    | URLhaus, OpenPhish           |
-| Version Control | Git, GitHub                  |
+| Category         | Technologies                  |
+| ---------------- | ----------------------------- |
+| Frontend         | React, JavaScript, HTML, CSS  |
+| Backend          | Python, FastAPI               |
+| Database         | TiDB Cloud (MySQL-compatible) |
+| Data Processing  | Python, ETL                   |
+| Data Sources     | URLhaus, OpenPhish            |
+| Frontend Hosting | Vercel                        |
+| Backend Hosting  | Render                        |
+| Version Control  | Git, GitHub                   |
 
-## Project Architecture
+## System Architecture
 
-The platform follows a modular architecture consisting of:
+The application follows a modular architecture:
 
-1. **Data Collection:** Collecting malicious URL intelligence from external sources.
-2. **ETL Pipeline:** Extracting, transforming, and preparing threat intelligence data.
-3. **Database Layer:** Storing structured threat intelligence records using MySQL.
-4. **Backend:** Providing API endpoints and application logic using FastAPI.
-5. **Frontend:** Presenting threat information through an interactive React dashboard.
+1. **Data Collection:** Retrieves malicious URL intelligence from external sources.
+2. **ETL Pipeline:** Extracts, transforms, and prepares threat intelligence data.
+3. **Database Layer:** Stores structured threat intelligence records.
+4. **Backend:** Provides API endpoints and application logic using FastAPI.
+5. **Frontend:** Displays threat information through an interactive React dashboard.
+
+### Deployment Architecture
+
+- **Vercel:** Hosts the React frontend.
+- **Render:** Hosts the FastAPI backend.
+- **TiDB Cloud:** Provides the MySQL-compatible database.
 
 ## Data Sources
 
@@ -47,17 +57,58 @@ The platform follows a modular architecture consisting of:
 
 Dataset usage and attribution are subject to the respective providers' terms.
 
+## Live Deployment
+
+| Component        | URL                                                                         |
+| ---------------- | --------------------------------------------------------------------------- |
+| Live Application | [maliciousurlfinder.vercel.app](https://maliciousurlfinder.vercel.app/)     |
+| Backend API      | [maliciousurlfinder.onrender.com](https://maliciousurlfinder.onrender.com/) |
+
 ## Getting Started
 
-The project is currently under development and has not yet been deployed.
-
-Requirements:
+### Prerequisites
 
 - Python
 - Node.js and npm
-- MySQL
+- Access to a MySQL-compatible database
 
-Detailed installation and configuration instructions will be added as the project setup is documented.
+### Local Setup
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/akshitaparihar050607/Malicious-URL-FInder.git
+cd Malicious-URL-FInder
+```
+
+**2. Set up the backend**
+
+```bash
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Configure the required database connection and environment variables using your local environment configuration.
+
+**3. Start the backend**
+
+```bash
+uvicorn main:app --reload
+```
+
+**4. Set up the frontend**
+
+Open a new terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend development server and backend API can now be accessed locally.
 
 ## Future Enhancements
 
@@ -65,10 +116,14 @@ Detailed installation and configuration instructions will be added as the projec
 - Expand global threat intelligence visualisations.
 - Integrate additional threat intelligence sources.
 - Enhance dashboard analytics and reporting.
-- Deploy the platform for public access.
+- Introduce advanced threat detection mechanisms.
 
 ## Developer
 
 Developed as a cybersecurity and threat intelligence project.
 
-**Status:** Under Development
+**Project Status:** Deployed and Live 🚀
+
+---
+
+\<p align="center">   \<strong>Malicious URL Finder\</strong>\<br>   Making cybersecurity intelligence more accessible. \</p>
