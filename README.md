@@ -2,7 +2,7 @@
 
 ### Cyber Threat Intelligence and Malicious URL Detection Platform
 
-\<p align="center">   \<a href="[https://maliciousurlfinder.vercel.app/](https://maliciousurlfinder.vercel.app/)">     \<strong>🌐 View Live Website\</strong>   \</a> \</p>
+**[🌐 Visit the Live Website](https://maliciousurlfinder.vercel.app/)**
 
 
 
@@ -125,5 +125,8 @@ Developed as a cybersecurity and threat intelligence project.
 **Project Status:** Deployed and Live 🚀
 
 ---
+---
 
-\<p align="center">   \<strong>Malicious URL Finder\</strong>\<br>   Making cybersecurity intelligence more accessible. \</p>
+**Malicious URL Finder**
+
+Making cybersecurity intelligence more accessible.
